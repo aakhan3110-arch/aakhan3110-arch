@@ -13,15 +13,3 @@
 * 🤖 Interested in Industrial AI, IoT, Robotics & Automation
 * 🌱 Currently learning Machine Learning and Industrial IoT Systems
 * ⚡ Building projects in Predictive Maintenance, Smart Manufacturing & Digital Twins
-
-
-
----
-
-# 📊 GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME\&theme=dracula)](https://git.io/streak-stats)
-
-<img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=dracula&layout=compact"/>
-
-
