@@ -9,23 +9,12 @@
 
 ### About Me
 
-* 🎓 Mechatronics Engineering Student at NUST Islamabad
+* 🎓 Mechatronics Engineering Student
 * 🤖 Interested in Industrial AI, IoT, Robotics & Automation
 * 🌱 Currently learning Machine Learning and Industrial IoT Systems
 * ⚡ Building projects in Predictive Maintenance, Smart Manufacturing & Digital Twins
-* 📫 Reach me at: **[your-email@example.com](mailto:your-email@example.com)**
 
----
 
-### Connect With Me
-
-[LinkedIn](YOUR_LINKEDIN_URL)
-
----
-
-### Languages & Tools
-
-[![My Skills](https://skillicons.dev/icons?i=python,c,cpp,matlab,arduino,git,github,vscode\&perline=8)](https://skillicons.dev)
 
 ---
 
